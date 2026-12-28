@@ -1,6 +1,11 @@
+---
+layout: default
+title: "Large Language Models: Principles and Practice"
+---
+
 # Large Language Models: Principles and Practice
 
-**STATS 498 | Winter 2027 | University of Michigan**
+**STATS 498 · Winter 2027 · University of Michigan**
 
 *Draft syllabus*
 
@@ -8,7 +13,7 @@ An undergraduate course on the principles and practice of large language models.
 
 ## Course information
 
-- **Instructor:** Ambuj Tewari | tewaria@umich.edu | Office hours: TBD
+- **Instructor:** Ambuj Tewari · tewaria@umich.edu · Office hours: TBD
 - **Lectures:** Tuesday and Thursday (80 minutes each), time/location TBD.
 - **Labs:** Wednesday (80 minutes), time/location TBD.
 - **GSIs:** Names, contact information, lab sections, and office hours: TBD.
