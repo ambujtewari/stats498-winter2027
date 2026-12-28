@@ -47,26 +47,28 @@ Late submissions are not accepted except for documented emergencies. Additional 
 
 AI tools may be used on programming homework, but students must understand, test, and take responsibility for all submitted work. AI assistance is prohibited during exams. Assignment-specific restrictions, if any, take precedence.
 
-## Tentative course schedule
+## Course outline
 
-| Unit | Lectures / JM reading | Wednesday lab / Raschka reading |
+| Unit | Lecture topics / JM readings | Lab topics / Raschka readings |
 | --- | --- | --- |
 | 1 | Introduction to LLMs (JM 1) | Environment and PyTorch setup |
-| 2 | Words, tokens, BPE, corpora (JM 2) | Text preparation and tokenization (R 2) |
-| 3 | N-gram LMs, likelihood, perplexity (JM 3) | N-gram experiments and evaluation |
-| 4 | Embeddings (JM 5) | Token and position embeddings (R 2) |
-| 5 | Self-attention (JM 7) | Attention and Q/K/V (R 3) |
-| 6 | Causal and multi-head attention (JM 7) | Causal masking and multi-head attention (R 3) |
-| 7 | Transformer blocks (JM 7) | LayerNorm, MLP, residuals (R 4) |
-| 8 | GPT architecture (JM 7) | Assemble GPT model (R 4) |
-| 9 | Pretraining and optimization (JM 7) | Training loop and loss curves (R 5) |
-| 10 | Decoding and evaluation (JM 7) | Sampling, checkpoints, GPT-2 weights (R 5) |
-| 11 | Pretrained model behavior and comparison (JM 7) | GPT-2 weight loading and logit verification (R 5) |
-| 12 | Fine-tuning and adaptation (JM 8) | Classification fine-tuning (R 6) |
-| 13 | Instruction tuning and LoRA (JM 8) | Instruction tuning; LoRA (R 7, App. E) |
-| 14 | Preference learning, alignment, synthesis (JM 8) | Post-training demonstrations |
+| 2 | Words, tokens and corpora (JM 2.1–2.5) | Text preparation and tokenization (R 2) |
+| 3 | N-gram language models (JM 3.1–3.6) | N-gram experiments and evaluation |
+| 4 | Embeddings (JM 5.1–5.5) | Token and position embeddings (R 2) |
+| 5 | Attention (JM 7.1) | Attention and Q/K/V (R 3) |
+| 6 | Transformer blocks and parallel computation (JM 7.2–7.3) | Causal and multi-head attention (R 3) |
+| 7 | Token and positional embeddings (JM 7.4) | LayerNorm, MLP, residuals (R 4) |
+| 8 | Language modeling head (JM 7.5) | Assemble GPT model (R 4) |
+| 9 | Decoding (JM 7.6) | Training loop and loss curves (R 5) |
+| 10 | Pretraining (JM 7.7) | Sampling and checkpoints (R 5) |
+| 11 | Contemporary LLMs (JM 7.8) | GPT-2 weight loading and verification (R 5) |
+| 12 | Instruction tuning (JM 8.1) | Classification fine-tuning (R 6) |
+| 13 | Parameter-efficient fine-tuning (JM 8.2) | Instruction tuning and LoRA (R 7, App. E) |
+| 14 | Preference learning and alignment (JM 8.3–8.4) | Post-training demonstrations |
 
-Schedule is tentative. Spring break: March 6–14. The first Wednesday (January 13) may be used for lab orientation; substantive labs begin January 20. Exact assignment dates will be announced on Canvas.
+Units represent conceptual topics rather than calendar weeks. Detailed lecture and lab schedules, assigned readings, slides, and assessment dates will be available on Canvas.
+
+Spring break: March 6–14. The first Wednesday (January 13) may be used for lab orientation; substantive labs begin January 20.
 
 ## Academic integrity
 
