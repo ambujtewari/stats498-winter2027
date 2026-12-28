@@ -1,6 +1,7 @@
 ---
 layout: default
 title: "Large Language Models: Principles and Practice"
+permalink: /
 ---
 
 # Large Language Models: Principles and Practice
