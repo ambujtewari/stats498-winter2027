@@ -58,13 +58,13 @@ AI tools may be used on programming homework, but students must understand, test
 | 5 | Self-attention (JM 7) | Attention and Q/K/V (R 3) |
 | 6 | Causal and multi-head attention (JM 7) | Causal masking and multi-head attention (R 3) |
 | 7 | Transformer blocks (JM 7) | LayerNorm, MLP, residuals (R 4) |
-| 8 | GPT architecture; exam review (JM 7) | Assemble GPT model (R 4) |
+| 8 | GPT architecture (JM 7) | Assemble GPT model (R 4) |
 | 9 | Pretraining and optimization (JM 7) | Training loop and loss curves (R 5) |
 | 10 | Decoding and evaluation (JM 7) | Sampling, checkpoints, GPT-2 weights (R 5) |
 | 11 | Pretrained model behavior and comparison | GPT-2 weight loading and logit verification |
 | 12 | Fine-tuning and adaptation (JM 8) | Classification fine-tuning (R 6) |
 | 13 | Instruction tuning and LoRA (JM 8) | Instruction tuning; LoRA (R 7, App. E) |
-| 14 | Preference learning, alignment, synthesis (JM 8) | Post-training demonstrations and review |
+| 14 | Preference learning, alignment, synthesis (JM 8) | Post-training demonstrations |
 
 Schedule is tentative. Spring break: March 6–14. The first Wednesday (January 13) may be used for lab orientation; substantive labs begin January 20. Exact assignment dates will be announced on Canvas.
 
