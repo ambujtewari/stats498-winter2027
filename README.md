@@ -8,21 +8,21 @@ permalink: /
 
 **STATS 498 · Winter 2027 · University of Michigan**
 
-*Draft syllabus*
+*Syllabus*
 
 An undergraduate course on the principles and practice of large language models. Students study language modeling, tokenization, embeddings, transformers, pretraining, decoding, and post-training, while progressively implementing a GPT-style language model in PyTorch.
 
 ## Course information
 
 - **Instructor:** Ambuj Tewari · tewaria@umich.edu · Office hours: TBD
-- **Lectures:** Tuesday and Thursday (80 minutes each), time/location TBD.
-- **Labs:** Wednesday (80 minutes), time/location TBD.
-- **GSIs:** Names, contact information, lab sections, and office hours: TBD.
+- **Lectures:** Tuesday and Thursday, 10–11:30, 2260 USB.
+- **Labs:** Wednesday, 4–5:30, AUD D AH.
+- **GSI:** Kevin Jin · kejin@umich.edu · Office hours: TBD.
 - **Canvas:** TBD.
 
 ## Textbooks and prerequisites
 
-- **Lectures:** Daniel Jurafsky and James H. Martin, *Speech and Language Processing*, 3rd ed., draft of August 19, 2026 (JM).
+- **Lectures:** Daniel Jurafsky and James H. Martin, *Speech and Language Processing*, 3rd ed. (JM).
 - **Labs:** Sebastian Raschka, *Build a Large Language Model (From Scratch)* (R).
 - **Prerequisites:** An undergraduate deep learning course; familiarity with Python, PyTorch, probability, and linear algebra.
 
@@ -36,9 +36,10 @@ By the end of the course, students should be able to explain language-model obje
 
 | Component | Weight | Details |
 | --- | --- | --- |
-| Lab-based homework | 20% | Approximately 6–7 individual programming assignments, roughly every other week. |
-| Midterm exam | 40% | Proctored, closed resource; date/time TBD. |
-| Final exam | 40% | Proctored, closed resource; date/time TBD. |
+| Lab-based homework | 25% | Approximately 6–7 individual programming assignments, roughly every other week. |
+| Midterm I exam | 25% | Proctored, closed resource; date/time TBD. |
+| Midterm II exam | 25% | Proctored, closed resource; date/time TBD. |
+| Final exam | 25% | Proctored, closed resource; date/time TBD. |
 
 Late submissions are not accepted except for documented emergencies. Additional assignment and exam instructions will be posted on Canvas.
 
