@@ -22,8 +22,8 @@ An undergraduate course on the principles and practice of large language models.
 
 ## Textbooks and prerequisites
 
-- **Lectures:** Daniel Jurafsky and James H. Martin, *Speech and Language Processing*, 3rd ed. (JM).
-- **Labs:** Sebastian Raschka, *Build a Large Language Model (From Scratch)* (R).
+- **Lectures:** Daniel Jurafsky and James H. Martin, [*Speech and Language Processing*](https://web.stanford.edu/~jurafsky/slp3/), 3rd ed. (JM).
+- **Labs:** Sebastian Raschka, [*Build a Large Language Model (From Scratch)*](https://www.manning.com/books/build-a-large-language-model-from-scratch) (R). [Companion GitHub repository](https://github.com/rasbt/LLMs-from-scratch).
 - **Prerequisites:** An undergraduate deep learning course; familiarity with Python, PyTorch, probability, and linear algebra.
 
 Lectures emphasize concepts and mathematical foundations using JM. Labs follow R to build, train, test, and adapt a language model. Labs generally reinforce material introduced in preceding lectures.
