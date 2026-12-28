@@ -61,7 +61,7 @@ AI tools may be used on programming homework, but students must understand, test
 | 8 | GPT architecture (JM 7) | Assemble GPT model (R 4) |
 | 9 | Pretraining and optimization (JM 7) | Training loop and loss curves (R 5) |
 | 10 | Decoding and evaluation (JM 7) | Sampling, checkpoints, GPT-2 weights (R 5) |
-| 11 | Pretrained model behavior and comparison | GPT-2 weight loading and logit verification |
+| 11 | Pretrained model behavior and comparison (JM 7) | GPT-2 weight loading and logit verification (R 5) |
 | 12 | Fine-tuning and adaptation (JM 8) | Classification fine-tuning (R 6) |
 | 13 | Instruction tuning and LoRA (JM 8) | Instruction tuning; LoRA (R 7, App. E) |
 | 14 | Preference learning, alignment, synthesis (JM 8) | Post-training demonstrations |
