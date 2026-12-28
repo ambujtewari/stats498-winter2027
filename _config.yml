@@ -2,8 +2,4 @@ title: "STATS 498: Large Language Models"
 description: "Principles and Practice | University of Michigan | Winter 2027"
 theme: minima
 
-header_pages:
-  - syllabus.md
-  - schedule.md
-  - resources.md
-  - projects.md
+header_pages: []
