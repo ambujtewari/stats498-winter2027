@@ -37,9 +37,9 @@ By the end of the course, students should be able to explain language-model obje
 | Component | Weight | Details |
 | --- | --- | --- |
 | Lab-based homework | 25% | Approximately 6–7 individual programming assignments, roughly every other week. |
-| Midterm I exam | 25% | Proctored, closed resource; date/time TBD. |
-| Midterm II exam | 25% | Proctored, closed resource; date/time TBD. |
-| Final exam | 25% | Proctored, closed resource; date/time TBD. |
+| Exam I | 25% | Proctored, closed resource; date/time TBD. |
+| Exam II | 25% | Proctored, closed resource; date/time TBD. |
+| Exam III | 25% | Proctored, closed resource; date/time TBD. |
 
 Late submissions are not accepted except for documented emergencies. Additional assignment and exam instructions will be posted on Canvas.
 
@@ -58,7 +58,7 @@ AI tools may be used on programming homework, but students must understand, test
 | 5 | Self-attention (JM 7) | Attention and Q/K/V (R 3) |
 | 6 | Causal and multi-head attention (JM 7) | Causal masking and multi-head attention (R 3) |
 | 7 | Transformer blocks (JM 7) | LayerNorm, MLP, residuals (R 4) |
-| 8 | GPT architecture; midterm review (JM 7) | Assemble GPT model (R 4) |
+| 8 | GPT architecture; exam review (JM 7) | Assemble GPT model (R 4) |
 | 9 | Pretraining and optimization (JM 7) | Training loop and loss curves (R 5) |
 | 10 | Decoding and evaluation (JM 7) | Sampling, checkpoints, GPT-2 weights (R 5) |
 | 11 | Pretrained model behavior and comparison | GPT-2 weight loading and logit verification |
