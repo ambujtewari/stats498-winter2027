@@ -37,15 +37,19 @@ By the end of the course, students should be able to explain language-model obje
 | Component | Weight | Details |
 | --- | --- | --- |
 | Lab-based homework | 25% | Approximately 6–7 individual programming assignments, roughly every other week. |
+| Canvas quizzes | 25% | Quizzes administered roughly weekly to reinforce lecture material and prepare students for exams. |
 | Exam I | 25% | Proctored, closed resource; date/time TBD. |
 | Exam II | 25% | Proctored, closed resource; date/time TBD. |
-| Exam III | 25% | Proctored, closed resource; date/time TBD. |
 
-Late submissions are not accepted except for documented emergencies. Additional assignment and exam instructions will be posted on Canvas.
+Late submissions are not accepted except for documented emergencies. Additional assignment, quiz, and exam instructions will be posted on Canvas.
 
 ## Use of AI
 
-AI tools may be used on programming homework, but students must understand, test, and take responsibility for all submitted work. AI assistance is prohibited during exams. Assignment-specific restrictions, if any, take precedence.
+- **Programming homework:** Generative AI tools may be used, but students must understand, test, and take responsibility for all submitted work.
+- **Canvas quizzes:** Generative AI assistance is permitted but discouraged. Students are encouraged to complete quizzes independently, as they are intended to help students prepare for exams.
+- **Exams:** AI assistance is prohibited.
+
+Assignment-specific restrictions, if any, take precedence.
 
 ## Course outline
 
