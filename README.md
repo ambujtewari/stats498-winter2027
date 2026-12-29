@@ -18,7 +18,7 @@ An undergraduate course on the principles and practice of large language models.
 - **Lectures:** Tuesday and Thursday, 10–11:30, 2260 USB.
 - **Labs:** Wednesday, 4–5:30, AUD D AH.
 - **GSI:** Kevin Jin · kejin@umich.edu · Office hours: TBD.
-- **Canvas:** TBD.
+- **Canvas:** [Course Canvas site](https://umich.instructure.com/courses/910137/).
 
 ## Textbooks and prerequisites
 
