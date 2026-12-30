@@ -22,7 +22,7 @@ An undergraduate course on the principles and practice of large language models.
 
 ## Textbooks and prerequisites
 
-- **Lectures:** Daniel Jurafsky and James H. Martin, [*Speech and Language Processing*](https://web.stanford.edu/~jurafsky/slp3/), 3rd ed. (JM). Since the textbook is under construction, the [version of record for this course (April 19, 2026)](https://umich.instructure.com/courses/910137/files?preview=49541450) has been saved on Canvas.
+- **Lectures:** Daniel Jurafsky and James H. Martin, [*Speech and Language Processing*](https://web.stanford.edu/~jurafsky/slp3/), 3rd ed. (JM). Since the textbook is under construction, the [version of record for this course (August 19, 2026)](https://umich.instructure.com/courses/910137/files?preview=49541450) has been saved on Canvas.
 - **Labs:** Sebastian Raschka, [*Build a Large Language Model (From Scratch)*](https://www.manning.com/books/build-a-large-language-model-from-scratch) (R). [Companion GitHub repository](https://github.com/rasbt/LLMs-from-scratch).
 - **Prerequisites:** An undergraduate deep learning course; familiarity with Python, PyTorch, probability, and linear algebra.
 
